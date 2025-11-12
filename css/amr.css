@@ -1,0 +1,20 @@
+
+.father {
+    background-color: red;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap;
+    align-content: flex-start.; */
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    background-color: black;
+    color: #fff;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    margin: 10px;
+}
